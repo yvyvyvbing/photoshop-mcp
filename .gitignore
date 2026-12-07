@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+output/
+logs/
+config.json
+config.local.json
+mcp-connector.json
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,12 @@
+{
+  "photoshop_exe": "C:\\Program Files\\Adobe\\Adobe Photoshop 2026\\Photoshop.exe",
+  "auto_launch": true,
+  "launch_timeout": 180,
+  "call_timeout": 120,
+  "output_dir": "output",
+  "preview_dir": "output\\previews",
+  "preview_max_size": 1400,
+  "allow_raw_jsx": true,
+  "host": "127.0.0.1",
+  "port": 8765
+}
