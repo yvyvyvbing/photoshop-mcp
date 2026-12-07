@@ -24,7 +24,8 @@
 ## 2. 安装
 
 ```powershell
-cd <本项目目录>
+git clone https://github.com/yvyvyvbing/photoshop-mcp.git
+cd photoshop-mcp
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
