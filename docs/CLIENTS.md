@@ -10,7 +10,7 @@ C:\path\to\ps-mcp\.venv\Scripts\python.exe -m psmcp
 C:\path\to\ps-mcp\.venv\Scripts\python.exe -m psmcp --http --host 127.0.0.1 --port 8765
 ```
 
-> 下文把 `C:\\path\\to\\ps-mcp` 换成你的实际目录；`cwd` 建议一起设置，服务会优先读取该目录的 `config.json`。
+> 下文用 `C:\\path\\to\\ps-mcp` 表示项目目录；本机实例为 `D:\\ps-mcp`。`cwd` 建议一起设置，服务会优先读取该目录的 `config.json`。
 
 ---
 
@@ -48,7 +48,7 @@ C:\path\to\ps-mcp\.venv\Scripts\python.exe -m psmcp --http --host 127.0.0.1 --po
 }
 ```
 
-在 Cursor 设置的 MCP 面板确认工具列表出现 64 项并变绿。
+在 Cursor 设置的 MCP 面板确认工具列表出现 82 项并变绿。
 
 ## 3. Cline / Roo Code（VS Code 扩展）
 
@@ -76,7 +76,7 @@ C:\path\to\ps-mcp\.venv\Scripts\python.exe -m psmcp --http --host 127.0.0.1 --po
 - 参数：`-m psmcp`
 - 工作目录：`C:\path\to\ps-mcp`
 
-保存后点「启用」，在工具列表里应看到 64 个 `ps_*` 工具。
+保存后点「启用」，在工具列表里应看到 82 个 `ps_*` 工具。
 
 ## 5. Continue（VS Code / JetBrains）
 
@@ -143,5 +143,6 @@ asyncio.run(main())
 1. Photoshop 是否已启动？`ps_status` 里 `connected` 为 false 时先 `ps_launch`。
 2. 客户端是否用了正确的 python.exe（`.venv\Scripts\python.exe`，不是系统 python）？
 3. `cwd` 是否指向项目目录？否则读不到 `config.json` 里的 `photoshop_exe`。
-4. 手动跑 `.venv\Scripts\python.exe -m psmcp --print-tools`，能打印 64 行说明服务本身没问题。
+4. 手动跑 `.venv\Scripts\python.exe -m psmcp --print-tools`，能打印 82 行说明服务本身没问题。
 5. 仍失败就看 `logs/` 下最新日志，通常是 COM 报"应用程序正在使用中"（Photoshop 有模态窗口）。
+
